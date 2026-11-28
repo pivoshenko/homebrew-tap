@@ -1,26 +1,26 @@
 class Musicforprogramming < Formula
   desc "A terminal player for musicforprogramming.net, written in Rust."
   homepage "https://github.com/pivoshenko/musicforprogramming"
-  version "1.4.2"
+  version "1.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.2/musicforprogramming-aarch64-apple-darwin.tar.gz"
-      sha256 "5aaedf57c109c21518bb6c25e566123cf0110951d57ceca74f6e1397ad049abd"
+      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.3/musicforprogramming-aarch64-apple-darwin.tar.gz"
+      sha256 "5826018c42294b81268eecc3147c18c66bae05e9e416eccffbf6579fca496016"
     else
-      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.2/musicforprogramming-x86_64-apple-darwin.tar.gz"
-      sha256 "e201834153060319fbab4b6469bb819901857ec0cdce5da21fff63b52c992b9e"
+      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.3/musicforprogramming-x86_64-apple-darwin.tar.gz"
+      sha256 "462e5016ef97acc54fb4280a9771df42c3b5d73af840bbd0cd07c41c9e250535"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.2/musicforprogramming-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "41f47fd0a9dc29881a58dbdbe9521abf0f66038c1a92abcd950a5afdc365106f"
+      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.3/musicforprogramming-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "593b1a09032a684a40c7b3f3e08ff59386f4e828f0867fa9ce00565535462154"
     else
-      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.2/musicforprogramming-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "be6193be5305bce59141ec2c10a57eaae2e36cc2bdc9c66178f1e2ef3c30d9c6"
+      url "https://github.com/pivoshenko/musicforprogramming/releases/download/v1.4.3/musicforprogramming-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7ae3a6aef9012b24ae5878b55fd601ecafbaff7694fa27ed34a53c8f0cf4cd4e"
     end
   end
 
