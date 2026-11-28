@@ -1,26 +1,26 @@
 class Kasetto < Formula
   desc "A declarative AI agent environment manager, written in Rust."
   homepage "https://github.com/pivoshenko/kasetto"
-  version "3.13.1"
+  version "3.13.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.1/kasetto-aarch64-apple-darwin.tar.gz"
-      sha256 "3b9abc0721094bb54741af7b5e6b38cdf63d17c1da5cf633a2aa06f05fb17591"
+      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.3/kasetto-aarch64-apple-darwin.tar.gz"
+      sha256 "984b77aef35df9c8d430ee97652bb295ad4ab46e457e344af026d85775417b68"
     else
-      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.1/kasetto-x86_64-apple-darwin.tar.gz"
-      sha256 "3eacd492dfa3ac0b75c0918b6614327b8a2de961a01f91240303ddc02e0c21d8"
+      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.3/kasetto-x86_64-apple-darwin.tar.gz"
+      sha256 "97f71e68ad7c8dde53db99afc190de1498bf9eaf3e57fa1031199b1d07403f81"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.1/kasetto-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "800633e877ad82f9c5371414ef1401b2adba9d87d60dd1563e5c5705d6d1ece2"
+      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.3/kasetto-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "939502dd25fdd3034a6aa47044dac99db5cd8ff005bafd2f38671d183f6637ef"
     else
-      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.1/kasetto-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "88a515c379efec78e21456634430bdfbdd57bec0d67f1b03221449fe8ca791d7"
+      url "https://github.com/pivoshenko/kasetto/releases/download/v3.13.3/kasetto-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "38a3e4541f88205477787277d6bf4b9f0bb89024c4b13ce1d968812ada5630d2"
     end
   end
 
